@@ -9,7 +9,7 @@ fn zip_unpack() -> i32 {
     let args: Vec<_> = std::env::args().collect();
 
     if args.len() < 2 {
-        println!("Usage: {} <filename>", args[0]);
+        eprintln!("Usage: {} <filename>", args[0]);
         return 1;
     }
 
